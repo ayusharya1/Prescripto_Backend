@@ -2,7 +2,6 @@ import doctorModel from "../models/doctorModel.js";
 import bcrypt from "bcrypt"
 import jwt from "jsonwebtoken"
 import appointmentModel from "../models/appointmentModel.js";
-import items from "razorpay/dist/types/items.js";
 const changeAvailability=async(req,res)=>{
     try {
         const {docId}=req.body
